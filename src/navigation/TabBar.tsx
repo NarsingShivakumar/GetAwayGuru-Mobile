@@ -3,9 +3,9 @@ import {StyleSheet, Text, View} from 'react-native';
 import type {BottomTabBarProps} from '@react-navigation/bottom-tabs';
 import Animated, {useAnimatedStyle, useSharedValue, withSpring} from 'react-native-reanimated';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
-import {ConfigIcon} from '../components/Icon';
-import {PressableScale} from '../components/PressableScale';
-import type {TabConfig} from '../config/types';
+import {ConfigIcon} from '../shared/components/ui/Icon';
+import {PressableScale} from '../shared/components/ui/PressableScale';
+import type {TabConfig} from '../features/remoteConfig';
 import {useTheme} from '../theme/useTheme';
 
 type Props = BottomTabBarProps & {tabs: TabConfig[]};

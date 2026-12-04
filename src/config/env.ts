@@ -12,16 +12,3 @@ export const DEFAULT_API_BASE_URL = Platform.select({
 
 export const REQUEST_TIMEOUT_MS = 12_000;
 export const UPLOAD_TIMEOUT_MS = 60_000;
-
-/** Backend routes (existing /GetAwayGuru routes + /api/v1 mobile additions). */
-export const ROUTES = {
-  login: '/GetAwayGuru/login',
-  signup: '/GetAwayGuru/signup',
-  packages: '/GetAwayGuru/packages',
-  destinations: '/GetAwayGuru/destinations',
-  bookings: '/GetAwayGuru/bookings',
-  config: '/api/v1/mobile/config',
-  adminPackages: '/GetAwayGuru/admin/packages',
-  offers: '/api/v1/offers',
-  pricePreview: '/api/v1/offers/preview',
-} as const;

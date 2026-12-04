@@ -1,6 +1,6 @@
 import type {TextStyle} from 'react-native';
-import type {ThemeTokens} from '../config/types';
-import {luminance, readableOn, withAlpha} from '../utils/color';
+import type {ThemeTokens} from '../features/remoteConfig/types/config.types';
+import {luminance, readableOn, withAlpha} from '../shared/utils/color';
 
 export type AppTheme = ReturnType<typeof buildTheme>;
 

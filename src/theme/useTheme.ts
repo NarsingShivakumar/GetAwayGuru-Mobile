@@ -1,5 +1,5 @@
 import {useMemo} from 'react';
-import {useAppSelector} from '../app/store';
+import {useAppSelector} from '../store/hooks';
 import {buildTheme, type AppTheme} from './buildTheme';
 
 export type {AppTheme};
